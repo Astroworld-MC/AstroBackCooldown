@@ -1,0 +1,21 @@
+name: AstroBackCooldown
+main: com.astroworld.backcooldown.AstroBackCooldown
+version: ${project.version}
+api-version: '1.20'
+author: Astroworld
+website: https://astroworldmc.com
+description: Configurable per-group cooldowns for the /back command from Essentials.
+depend: [Essentials]
+softdepend: [LuckPerms]
+commands:
+  backcooldown:
+    description: Manage AstroBackCooldown settings.
+    usage: /backcooldown reload
+    permission: astrobackcooldown.admin
+permissions:
+  astrobackcooldown.admin:
+    description: Allows reloading AstroBackCooldown configuration.
+    default: op
+  astrobackcooldown.bypass:
+    description: Bypass the /back cooldown entirely.
+    default: false

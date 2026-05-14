@@ -1,0 +1,27 @@
+# AstroBackCooldown Configuration
+# https://astroworldmc.com
+
+# Permission group cooldowns (in seconds).
+# Maps LuckPerms primary group names to cooldown durations.
+# Players are matched to the first group found; if no group matches, the
+# "default" value is used. Set a group to 0 to give it no cooldown.
+cooldowns:
+  default: 2700      # 45 minutes
+  vip: 1800          # 30 minutes
+  vipplus: 1200      # 20 minutes
+  mvp: 900           # 15 minutes
+  admin: 0           # no cooldown
+
+# Permission node that bypasses the cooldown entirely.
+# Players with this permission skip all cooldown checks.
+bypass-permission: "astrobackcooldown.bypass"
+
+# Message shown when a player is still on cooldown.
+# Placeholders: {minutes} and {seconds}
+message-format: "&cYou can use /back again in {minutes} minutes and {seconds} seconds."
+
+# Which command labels trigger the cooldown.
+# Add aliases here if you have custom /back aliases.
+command-aliases:
+  - "back"
+  - "essentials:back"
